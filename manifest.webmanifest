@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "AI Melody Studio",
+  "short_name": "Melody Studio",
+  "description": "대화형 멜로디 작곡 및 멀티트랙 연주 스튜디오",
+  "lang": "ko-KR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#101321",
+  "theme_color": "#151827",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
